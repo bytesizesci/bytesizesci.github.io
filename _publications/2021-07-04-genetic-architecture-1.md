@@ -3,7 +3,7 @@ title: "Genetic architecture modulates diet-induced hepatic mRNA and miRNA expre
 collection: publications
 category: manuscripts
 permalink: /publication/2021-07-04-genetic-architecture-1
-#excerpt: ''
+excerpt: 'Genetic approaches in model organisms have consistently demonstrated that molecular traits such as gene expression are under genetic regulation, similar to clinical traits...'
 date: 2021-07-04
 venue: 'GENETICS'
 #slidesurl: 'https://academicpages.github.io/files/slides1.pdf'
