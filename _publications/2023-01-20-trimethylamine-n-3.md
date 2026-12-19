@@ -3,7 +3,7 @@ title: "Trimethylamine N-oxide response to a mixed macronutrient tolerance test 
 collection: publications
 category: manuscripts
 permalink: /publication/2023-01-20-trimethylamine-n-3
-#excerpt: 'This paper is about the number 3. The number 4 is left for future work.'
+excerpt: 'Plasma trimethylamine n-oxide (TMAO) concentration increases in responses to feeding TMAO, choline, phosphatidylcholine, L-carnitine, and betaine but it is unknown whether concentrations change following a mixed macronutrient tolerance test (MMTT) with limited amounts of TMAO precursors...'
 date: 2023-01-20
 venue: 'International Journal of Molecular Sciences'
 #slidesurl: 'https://academicpages.github.io/files/slides3.pdf'
