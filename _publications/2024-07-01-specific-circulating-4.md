@@ -3,10 +3,10 @@ title: "Specific circulating miRNAs are associated with plasma lipids in a healt
 collection: publications
 category: manuscripts
 permalink: /publication/2024-07-01-specific-circulating-4
-#excerpt: 'This paper is about fixing template issue #693.'
+#excerpt: 'Low-density lipoprotein cholesterol (LDL-c) is both a therapeutic target and a risk factor for cardiovascular disease (CVD)...'
 date: 2024-02-17
 venue: 'Physiological Genomics'
-paperurl: 'https://academicpages.github.io/files/paper3.pdf](https://doi.org/10.1152/physiolgenomics.00087.2023'
+paperurl: 'https://doi.org/10.1152/physiolgenomics.00087.2023'
 citation: 'Evans, L. W., Durbin-Johnson, B., Sutton, K. J., Yam, P., Bouzid, Y. Y., Cervantes, E., Bonnel, E., Stephenson, C. B., & Bennett, B. J. (2024). Specific circulating miRNAs are associated with plasma lipids in a healthy American cohort. Physiological genomics, 56(7), 492–505. https://doi.org/10.1152/physiolgenomics.00087.2023'
 ---
 
