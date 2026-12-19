@@ -3,7 +3,7 @@ title: "Multi-omic modelling of body mass index response to a dietary weight los
 collection: publications
 category: manuscripts
 permalink: /publication/2026-07-15-multiomic-modelling-6
-#excerpt: 'This paper is about fixing template issue #693.'
+excerpt: 'Obesity is a multifactorial condition, and there is wide heterogeneity in responses to weight loss interventions...'
 date: 2026-07-15
 venue: 'Gut Microbes'
 paperurl: 'https://doi.org/10.1080/19490976.2026.2696645'
